@@ -3,3 +3,9 @@ Welcome to the ESX Real Parking wiki!
 My discord is `Akkariin#0336`, our discord server: https://discord.gg/3KKtpQT
 
 if you have any question or need help, please contact me.
+
+## What's new in version 1.2?
+* Added esx_policejob support, the police can impound the vehicle now
+* Added esx_advancedgarage support
+* Fixed a lot of bugs
+* Optimize the script, the performance is better now
