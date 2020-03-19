@@ -7,10 +7,10 @@ If you are using 1.1 version, please follow this to update:
 3. Use the new files to replace the `client/main.lua` and `server/main.lua`
 4. Execute this in the database
 ```
-INSERT INTO `ets`.`items`(`name`, `label`, `limit`) VALUES ('parkingcard', 'Parking Card', -1);
+INSERT INTO `items`(`name`, `label`, `limit`) VALUES ('parkingcard', 'Parking Card', -1);
 ```
 If you using ESX 1.2.0 version, please execute this:
 ```
-INSERT INTO `ets`.`items`(`name`, `label`, `weight`) VALUES ('parkingcard', 'Parking Card', 1);
+INSERT INTO `items`(`name`, `label`, `weight`) VALUES ('parkingcard', 'Parking Card', 1);
 ```
 5. Restart the server
