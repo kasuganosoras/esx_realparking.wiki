@@ -7,5 +7,6 @@ if you have any question or need help, please contact me.
 ## What's new in version 1.2?
 * Added esx_policejob support, the police can impound the vehicle now
 * Added esx_advancedgarage support
+* Added parking card, if player has a parking card they don't need to pay for parking
 * Fixed a lot of bugs
 * Optimize the script, the performance is better now
