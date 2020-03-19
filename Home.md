@@ -10,3 +10,5 @@ if you have any question or need help, please contact me.
 * Added parking card, if player has a parking card they don't need to pay for parking
 * Fixed a lot of bugs
 * Optimize the script, the performance is better now
+
+For update help, please read [[Update v1.1 to v1.2]](https://github.com/kasuganosoras/esx_realparking/wiki/Update-v1.1-to-v1.2)
